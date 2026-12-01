@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用文档去 AI 味"
+  short_description: "审查报告、方案与文章中的 AI 味，保留事实和作者声音，修订并交付完整文档"
+  default_prompt: "请用 $document-quality-editor 审查并精修这份通用文档，保留事实、数据、作者声音和必要限定，输出完整成稿与简明修改记录。"

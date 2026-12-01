@@ -1,0 +1,4 @@
+interface:
+  display_name: "专利文档去 AI 味"
+  short_description: "审查专利与技术交底中的 AI 味，保留技术特征与保护范围并交付精修全文"
+  default_prompt: "请用 $patent-document-editor 审查并精修这份专利文档，保留技术方案、权利要求、公式数据和证据边界，输出完整文档与修改记录。"
